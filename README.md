@@ -1,7 +1,5 @@
 # Hey, I’m [Max Berman](https://www.linkedin.com/in/maxberman/) 👋
 
-**Creative Developer & Product Engineer · Founder of [NakNick](https://naknick.com/)**
-
 Over the past 15+ years, I’ve built web products across digital marketing, iGaming, Web3, SaaS and healthcare. I’ve worked on engineering teams, co-founded a multiplayer arcade and launched products of my own. My favorite part is getting the first version into someone’s hands and seeing what they do with it.
 
 I’m open to **full-time roles, freelance projects and long-term contracts** in Berlin or remotely. Through NakNick, I also build white-label games for agencies.
