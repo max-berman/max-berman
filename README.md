@@ -48,4 +48,4 @@ I built a Nintendo Switch price tracker that helped players find deals, organize
 
 ## Work with me
 
-If you’re hiring an engineer or need someone to build a game under your agency’s brand, [tell me what you’re working on](mailto:maxberman@gmail.com).
+If you’re hiring an engineer or need someone to build a game under your agency’s brand, [tell me what you’re working on](mailto:max@naknick.com).
