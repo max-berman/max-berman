@@ -1,45 +1,51 @@
-# [Max Berman](https://www.linkedin.com/in/maxberman/)
+# Hey, I’m [Max Berman](https://www.linkedin.com/in/maxberman/) 👋
 
-As an Indie Hacker/Web Engineer I have an avid appetite for innovation and keen interest in spotting market niches.
-I self-built a diverse array of small products ranging from dating apps to Web3 Dapps, and from a network of gaming websites, games and platforms.
-What particularly captivates me at this point is blending gaming with AI and Web3 which led to the inception of QuizBooth, PlayChap & TopFrog
+**Creative Developer & Product Engineer · Founder of [NakNick](https://naknick.com/)**
 
+Over the past 15+ years, I’ve built web products across digital marketing, iGaming, Web3, SaaS and healthcare. I’ve worked on engineering teams, co-founded a multiplayer arcade and launched products of my own. My favorite part is getting the first version into someone’s hands and seeing what they do with it.
 
-## **Products**
+I’m open to **full-time roles, freelance projects and long-term contracts** in Berlin or remotely. Through NakNick, I also build white-label games for agencies.
 
-### [NakNick.com](https://naknick.com)
-At [NakNick.com](https://naknick.com) I tinker with different game concepts, blending classic mechanics with my own twist to craft gaming experiences that offer modern convenience and casual gameplay.  
-The games are seamlessly integrated with a leaderboard and utilized to promote products and services to enhance customer engagement with brands.  
+## Featured project · [NakNick](https://naknick.com/)
 
-### [QuizBooth.games](https://quizbooth.games/)   
-AI-powered custom trivia questions builder for trade shows and events, it helps exhibitors capture leads while visitors have fun competing for prizes.
+I run a creative technology studio that builds branded games and interactive campaigns for consumer brands and agencies. I work with clients to figure out what would make their audience stop and play, then design the game, write the code and build the tools to measure what happens next.
 
-### TopFrog
+**[Play a 30-second game →](https://naknick.com/branded-game-demos)** · [Explore the case studies](https://naknick.com/branded-games-examples)
 
-*Currently is on pause*
+### [Mission NasAllegra](https://naknick.com/branded-games-examples#nasallegra-campaign) · Opella Germany
 
-[Concept Design](https://max-berman.github.io/leaderboard-mvp/)
+To introduce a new nasal spray, I turned pollen into the enemy in a retro space arcade game. I designed the gameplay, drew the pixel art and built the live leaderboard and opt-in data collection for the web and trade shows.
 
-**B2C** - Provides casual gamers the ability to earn meme/stable coins at playing casual skill games by incentivizing gameplay via blockchain-powered leaderboard ranking system  
-**B2B** - In-game branding & sponsorships via highly engaged competitions
+**983 unique players · 2,042 game sessions · 1,400+ hours of recorded playtime**
 
+### [QuizBooth](https://quizbooth.games/) · Self-service event trivia
 
+I built both sides of a live quiz. Organizers can generate draft questions with AI, edit them and publish a branded game. Players scan a QR code and compete for a spot on the leaderboard. After the event, organizers can review results and export leads.
 
+### [Hunchy](https://hunchy.games/) · Six guesses, one number
 
+How many calories are in that cookie? I built Hunchy so brands can turn a product fact into a guessing game. Each guess narrows the range, and players have six tries to get it right.
 
-### PlayChap
-Bootstrapped [PlayChap.io](https://vimeo.com/345640403), a multiplayer arcade platform that enabled users to wager cryptocurrency on competitive arcade gameplay.  
-While the platform is no longer accessible, you can catch a glimpse of the entire user flow in action in this [MVP demo](https://youtu.be/xAszdLDRZoc).
+### [Santee Brews & Bites fundraiser](https://www.youtube.com/watch?v=hjeGOye-nyg) · San Diego
 
-### TindHancer  
-Built a standalone web-application [TindHancer](https://www.youtube.com/watch?v=Lmvf4Tyg-jA) by reverse engineering Tinder's API, which allowed users to bypass Tinder's subscription model and access premium features for free, including:  
-`😍 Seeing who likes you on Tinder without paying`  
-`🌎 Changing geo-location`
-`TindHancer also introduced new features such as:`  
-`🤖 An auto swiper bot to automate liking profiles`  
-`👥 The ability to share profiles with friends`  
-`🕵 Infinite scrolling to browse profiles rather than swiping`  
+I coordinated the booth activation and built a sponsor-backed game guests could play on their phones. A live leaderboard showed the score to beat. Guests could earn rewards and choose to leave their email after playing.
 
- 
-### [PlayLikeScrooge.com](http://web.archive.org/web/20241223123056/https://playlikescrooge.com/)
-Developed a comprehensive game price tracker and monitoring service tailored for the Nintendo Switch Console. It helps gamers find the best deals, connect with other Switch players for online multiplayer and local co-op sessions as well as efficiently manage their games list.
+**200+ rounds played · 70 voluntary email submissions in one day**
+
+## Earlier projects
+
+### [PlayChap](https://vimeo.com/345640403) · Multiplayer arcade
+
+I co-founded and bootstrapped a platform where players could wager cryptocurrency on head-to-head arcade matches. I designed the game economy, built matchmaking and payment flows, and led the engineering team. The platform has since closed, but you can [watch the full MVP walkthrough](https://youtu.be/xAszdLDRZoc).
+
+### [TindHancer](https://www.youtube.com/watch?v=Lmvf4Tyg-jA) · Legacy project
+
+What would Tinder feel like without swiping? I reverse-engineered its API and built an unofficial web client with a scrollable feed, profile sharing and location controls.
+
+### [PlayLikeScrooge](https://web.archive.org/web/20241223123056/https://playlikescrooge.com/) · Archived
+
+I built a Nintendo Switch price tracker that helped players find deals, organize their collections and find people to play with online or on the same couch.
+
+## Work with me
+
+If you’re hiring an engineer or need someone to build a game under your agency’s brand, [tell me what you’re working on](mailto:maxberman@gmail.com).
